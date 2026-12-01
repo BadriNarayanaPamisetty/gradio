@@ -1,5 +1,12 @@
 # @self/tootils
 
+## 0.17.0-dev.1
+
+### Dependency updates
+
+- @gradio/utils@0.16.0-dev.0
+- @gradio/statustracker@0.17.0-dev.0
+
 ## 0.17.0-dev.0
 
 ### Features
